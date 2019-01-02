@@ -12,7 +12,7 @@
 
 ### Down, down, down the rabbit hole Alice fell. She landed just in time to see the rabbit disappear through a tiny door.
 
-### Alice tried to follow him, but she was too big, Just then, the Doorknob began to talk to her! It suggested she look at a bottle sitting on a nearby table. Alice did. On the bottle was a tag that said DRINK ME. She thought that seemed like a fine idea. She opened the bottle and drank the contents.
+### Alice tried to follow him, but she was too big, Just then, the Doorknob began to talk to her! It suggested she look at a bottle sitting on a nearby table. Alice did. On the bottle was a tag that said DRINK ME. She thought that seemed like a fine idea. She opened the bottle and drank the contents. With every sip, she got smaller and smaller.
 
 
 
