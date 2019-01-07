@@ -17,3 +17,5 @@
 * The waves dashed against the cliff.
 * The horses dashed out of the burning stable.
 * I must dash off now.
+
+**White  Elephant**: A possession that is useless or troublesome, especially one that is expensive to maintain or difficult to dispose of.
