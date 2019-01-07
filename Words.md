@@ -27,3 +27,7 @@
 * Girl: "I don't want to, I can't do it and i'm scared"
 * Boy: "C'mon! Egg Up and take on the black diamond"
 
+**Suck It Up**: To endure a period of mental, physical, or emotional hardship with no complaining
+*I don't care if you're sad, get out there, **suck it up** and deal with it!
+
+
