@@ -21,3 +21,9 @@
 **White  Elephant**: A possession that is useless or troublesome, especially one that is expensive to maintain or difficult to dispose of.
 
 **Egg On**: Incite, Urge ahead, provoke someone to do something that usually foolish or dangerous.
+
+**Egg Up**: Stop being a girly girl and suck it up and do something daring, go after something and overcome the task at hand
+* Boy: "Let's go down this Black Diamond slope"
+* Girl: "I don't want to, I can't do it and i'm scared"
+* Boy: "C'mon! Egg Up and take on the black diamond"
+
