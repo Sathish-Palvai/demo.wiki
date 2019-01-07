@@ -19,3 +19,5 @@
 * I must dash off now.
 
 **White  Elephant**: A possession that is useless or troublesome, especially one that is expensive to maintain or difficult to dispose of.
+
+**Egg On**: Incite, Urge ahead, provoke someone to do something that usually foolish or dangerous.
