@@ -31,6 +31,6 @@
 * I don't care if you're sad, get out there, **suck it up** and deal with it!
 
 **Heuristic: `COMPUTING`
-*proceeding to a solution by trial and error or by rules that are only loosely defined.
-*enabling a person to discover or learn something for themselves.
+* proceeding to a solution by trial and error or by rules that are only loosely defined.
+* enabling a person to discover or learn something for themselves.
 
