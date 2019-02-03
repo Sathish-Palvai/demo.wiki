@@ -34,3 +34,7 @@
 * proceeding to a solution by trial and error or by rules that are only loosely defined.
 * enabling a person to discover or learn something for themselves.
 
+**Canonical: `COMPUTING`
+* When referring to programming, canonical means conforming to well-established patterns or rules. 
+* The term is typically used to describe whether or not a programming interface follows the already established 
+  standard.
