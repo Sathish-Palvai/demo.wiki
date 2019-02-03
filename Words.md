@@ -30,11 +30,11 @@
 **Suck It Up**: To endure a period of mental, physical, or emotional hardship with no complaining
 * I don't care if you're sad, get out there, **suck it up** and deal with it!
 
-**Heuristic: `COMPUTING`
+** Heuristic: `COMPUTING`
 * proceeding to a solution by trial and error or by rules that are only loosely defined.
 * enabling a person to discover or learn something for themselves.
 
-**Canonical: `COMPUTING`
+** Canonical: `COMPUTING`
 * When referring to programming, canonical means conforming to well-established patterns or rules. 
 * The term is typically used to describe whether or not a programming interface follows the already established 
   standard.
